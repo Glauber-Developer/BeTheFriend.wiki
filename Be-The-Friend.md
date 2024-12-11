@@ -1,0 +1,100 @@
+# **Wiki - Be The Friend**
+
+Bem-vindo à documentação do projeto **Be The Friend**. Este projeto visa criar uma plataforma que facilite a interação entre idosos e pessoas dispostas a oferecer ajuda, promovendo uma rede colaborativa e segura.
+
+---
+
+## **Sumário**
+
+1. [Visão Geral](#visão-geral)  
+2. [Tecnologias Utilizadas](#tecnologias-utilizadas)  
+3. [Estrutura do Projeto](#estrutura-do-projeto)  
+4. [Guia de Instalação](#guia-de-instalação)  
+5. [Endpoints Disponíveis](#endpoints-disponíveis)  
+6. [Referências do Projeto](#referências-do-projeto)  
+7. [Licença](#licença)  
+
+---
+
+## **Visão Geral**
+
+O objetivo deste projeto é criar uma rede social onde idosos podem publicar necessidades ou solicitar ajuda, e voluntários podem se cadastrar para atender a essas demandas. As principais funcionalidades incluem:
+
+- Cadastro e autenticação de usuários.  
+- Publicação de atividades e pedidos de ajuda.  
+- Sistema de mensagens entre os usuários para facilitar a comunicação.  
+- Dashboard para visualização de atividades pendentes.  
+
+---
+
+## **Tecnologias Utilizadas**
+
+### **Backend**
+- **Java 17**  
+- **Spring Boot**  
+- **Spring Data JPA**
+- **Spring Security**
+- **Json Web Token(JWT)**  
+- **Swagger**
+- **Docker** 
+- **PostgreSQL**
+- **Insomnia**
+- **DBeaver CE**
+
+### **Frontend**
+- **React**  
+- **TypeScript**
+- **Axios**
+- **React-Router-Dom**  
+- **CSS**  
+
+---
+
+## **Estrutura do Projeto**
+
+### **Backend**
+Adotamos Clean Architecture e Domain Driven Design para estruturar o projeto, conseguindo desacoplar as camadas, tornando a aplicação robusta, escalável, testável e facilitando a comunicação(linguagem ubíqua) com os especialistas de domínio.
+- **Domain**: Contém as entidades do domínio e seus Enums.  
+- **App**: Casos de uso, serviços e controllers.  
+- **Infrastructure**: Implementações de repositórios para acesso com o banco de dados, configurações de segurança e acesso às rotas da aplicação.  
+
+### **Frontend**
+- **Pages**: Componentes principais para as páginas do aplicativo.  
+- **Components**: Componentes reutilizáveis como botões, modais e cards.  
+- **Services**: Comunicação com a API.  
+
+---
+
+## **Guia de Instalação**
+
+### **Pré-requisitos**
+- **Java 17**
+- **Maven**  
+- **NPM**  
+- **Docker**  
+
+### **Passos**
+
+#### **Executando o Projeto**
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/Glauber-Developer/BeTheFriend.git
+   cd BeTheFriend/bethefriend-front
+   npm install
+   cd ..
+   docker-compose build
+   docker-compose up
+
+---
+
+## **Referências do Projeto**
+
+- [Repositório Java JWT](https://github.com/auth0/java-jwt)
+- [Vídeo Spring Security](https://www.youtube.com/watch?v=5w-YCcOjPD0&t=3740s)
+- [Repositório React - StartDB](https://github.com/empucrs/StartDB_nov24)
+
+
+---
+
+## **Licença**
+Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](https://opensource.org/license/mit-0) para mais informações.
