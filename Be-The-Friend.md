@@ -47,6 +47,7 @@ O objetivo deste projeto é criar uma rede social onde idosos podem publicar nec
 - **Axios**
 - **React-Router-Dom**  
 - **CSS**  
+- **Figma**
 
 ---
 
@@ -59,8 +60,9 @@ Adotamos Clean Architecture e Domain Driven Design para estruturar o projeto, co
 - **Infrastructure**: Implementações de repositórios para acesso com o banco de dados, configurações de segurança e acesso às rotas da aplicação.  
 
 ### **Frontend**
+Optamos por utilizar React para construir interfaces dinâmicas e reutilizáveis, aproveitando sua performance e modularidade. O TypeScript foi adotado para trazer maior segurança ao código, facilitando o desenvolvimento e manutenção com tipagem estática. O estilo foi implementado com CSS, garantindo personalização, proporcionando uma experiência visual agradável. Para a integração com o back-end, utilizamos o Axios, que oferece uma API simples e eficiente para lidar com requisições, permitindo comunicação robusta e organizada entre as camadas da aplicação.
 - **Pages**: Componentes principais para as páginas do aplicativo.  
-- **Components**: Componentes reutilizáveis como botões, modais e cards.  
+- **Components**: Componentes reutilizáveis como botões, navbar, modais e cards.  
 - **Services**: Comunicação com a API.  
 
 ---
@@ -92,6 +94,7 @@ Adotamos Clean Architecture e Domain Driven Design para estruturar o projeto, co
 - [Repositório Java JWT](https://github.com/auth0/java-jwt)
 - [Vídeo Spring Security](https://www.youtube.com/watch?v=5w-YCcOjPD0&t=3740s)
 - [Repositório React - StartDB](https://github.com/empucrs/StartDB_nov24)
+- [Repositório CSS - StartDB](https://github.com/KonAndrea/DBStart2024)
 
 
 ---
