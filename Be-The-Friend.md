@@ -22,10 +22,11 @@ Bem-vindo à documentação do projeto **Be The Friend**. Este projeto visa cria
 
 O objetivo deste projeto é criar uma rede social onde idosos podem publicar necessidades ou solicitar ajuda, e voluntários podem se cadastrar para atender a essas demandas. As principais funcionalidades incluem:
 
-- Cadastro e autenticação de usuários.  
+- Cadastro e autenticação de usuários.
+- Dashboard de usuários com filtragem por localização e tipo de usuário.
 - Publicação de atividades e pedidos de ajuda.  
-- Sistema de mensagens entre os usuários para facilitar a comunicação.  
-- Dashboard para visualização de atividades pendentes.  
+- Sistema de mensagens entre os usuários para facilitar a comunicação.
+- Dashboard para visualização, edição de atividades e perfil.  
 
 ---
 
