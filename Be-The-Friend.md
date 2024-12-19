@@ -18,6 +18,11 @@ Bem-vindo à documentação do projeto **Be The Friend**. Este projeto visa cria
 
 ---
 
+## **Apresentação**
+
+[Link da apresentação](https://www.canva.com/design/DAGZu0cGvhk/cs8gK1caO6JLwPevW30eFQ/edit?utm_content=DAGZu0cGvhk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+---
 ## **Visão Geral**
 
 O objetivo deste projeto é criar uma rede social onde idosos podem publicar necessidades ou solicitar ajuda, e voluntários podem se cadastrar para atender a essas demandas. As principais funcionalidades incluem:
@@ -94,7 +99,7 @@ Optamos por utilizar React para construir interfaces dinâmicas e reutilizáveis
 
 ## **Endpoints Disponíveis**
 
-http://localhost:8081/swagger-ui.html
+[Link dos endpoints](http://localhost:8081/swagger-ui.html)
 
 ![image](https://github.com/user-attachments/assets/532df687-815c-4d9a-8afa-f4e6e64bf3db)
 ![image](https://github.com/user-attachments/assets/69489ccd-0ab6-4d45-9733-ccd0f922fd2c)
@@ -106,7 +111,7 @@ http://localhost:8081/swagger-ui.html
 
 ## **Figma**
 
-https://www.figma.com/design/B6WYm9VSM4G2T0SYJ4I2d9/BeTheFriend_Figma?node-id=0-1&t=kNabpc8DoiYvJ2xV-1
+[Link do desenvolvimento Figma](https://www.figma.com/design/B6WYm9VSM4G2T0SYJ4I2d9/BeTheFriend_Figma?node-id=0-1&t=kNabpc8DoiYvJ2xV-1)
 
 Desenvolvemos as telas iniciais da aplicação no Figma, incluindo a interface de login, cadastro, pesquisa e agendamento. Durante o processo de design, definimos uma paleta de cores que transmite acolhimento e acessibilidade, fontes claras e legíveis para melhor usabilidade, e elementos visuais intuitivos que garantem uma experiência agradável para todos os usuários.
 
