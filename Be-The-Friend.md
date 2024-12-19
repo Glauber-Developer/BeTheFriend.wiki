@@ -10,9 +10,11 @@ Bem-vindo à documentação do projeto **Be The Friend**. Este projeto visa cria
 2. [Tecnologias Utilizadas](#tecnologias-utilizadas)  
 3. [Estrutura do Projeto](#estrutura-do-projeto)  
 4. [Guia de Instalação](#guia-de-instalação)  
-5. [Endpoints Disponíveis](#endpoints-disponíveis)  
-6. [Referências do Projeto](#referências-do-projeto)  
-7. [Licença](#licença)  
+5. [Endpoints Disponíveis](#endpoints-disponíveis)
+6. [Figma](#figma)
+7. [Diagrama de Fluxo](#diagrama-de-fluxo)  
+8. [Referências do Projeto](#referências-do-projeto)  
+9. [Licença](#licença)  
 
 ---
 
@@ -39,6 +41,7 @@ O objetivo deste projeto é criar uma rede social onde idosos podem publicar nec
 - **Docker** 
 - **PostgreSQL**
 - **Insomnia**
+- **Mermaid**
 - **DBeaver CE**
 
 ### **Frontend**
@@ -105,6 +108,13 @@ http://localhost:8081/swagger-ui.html
 https://www.figma.com/design/B6WYm9VSM4G2T0SYJ4I2d9/BeTheFriend_Figma?node-id=0-1&t=kNabpc8DoiYvJ2xV-1
 
 Desenvolvemos as telas iniciais da aplicação no Figma, incluindo a interface de login, cadastro, pesquisa e agendamento. Durante o processo de design, definimos uma paleta de cores que transmite acolhimento e acessibilidade, fontes claras e legíveis para melhor usabilidade, e elementos visuais intuitivos que garantem uma experiência agradável para todos os usuários.
+
+
+---
+
+## **Diagrama de Fluxo**
+
+![image](https://github.com/user-attachments/assets/aaa42b59-605d-43e5-b89f-fcf3b7c9f88d)
 
 
 ---
