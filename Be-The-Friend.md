@@ -90,7 +90,7 @@ Optamos por utilizar React para construir interfaces dinâmicas e reutilizáveis
 
 ## **Endpoints Disponíveis**
 
-http://localhost:8081/api/swagger-ui.html
+http://localhost:8081/swagger-ui.html
 
 ![image](https://github.com/user-attachments/assets/532df687-815c-4d9a-8afa-f4e6e64bf3db)
 ![image](https://github.com/user-attachments/assets/69489ccd-0ab6-4d45-9733-ccd0f922fd2c)
