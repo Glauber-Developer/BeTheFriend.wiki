@@ -100,6 +100,14 @@ http://localhost:8081/swagger-ui.html
 
 ---
 
+## **Figma**
+
+https://www.figma.com/design/B6WYm9VSM4G2T0SYJ4I2d9/BeTheFriend_Figma?node-id=0-1&t=kNabpc8DoiYvJ2xV-1
+
+Desenvolvemos as telas iniciais da aplicação no Figma, incluindo a interface de login, cadastro, pesquisa e agendamento. Durante o processo de design, definimos uma paleta de cores que transmite acolhimento e acessibilidade, fontes claras e legíveis para melhor usabilidade, e elementos visuais intuitivos que garantem uma experiência agradável para todos os usuários.
+
+
+---
 ## **Referências do Projeto**
 
 - [Repositório Java JWT](https://github.com/auth0/java-jwt)
