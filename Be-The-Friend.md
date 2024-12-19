@@ -86,6 +86,17 @@ Optamos por utilizar React para construir interfaces dinâmicas e reutilizáveis
    cd ..
    docker-compose build
    docker-compose up
+---
+
+## **Endpoints Disponíveis**
+
+http://localhost:8081/api/swagger-ui.html
+
+![image](https://github.com/user-attachments/assets/532df687-815c-4d9a-8afa-f4e6e64bf3db)
+![image](https://github.com/user-attachments/assets/69489ccd-0ab6-4d45-9733-ccd0f922fd2c)
+![image](https://github.com/user-attachments/assets/2b0fbe5e-db4d-49e2-94ed-472894b135a8)
+![image](https://github.com/user-attachments/assets/84e47cef-9692-4232-8d9f-2dba6ff40df5)
+
 
 ---
 
